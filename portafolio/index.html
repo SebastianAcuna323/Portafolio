@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio | Portafolio de desarrollador web</title>
+  <meta name="description" content="Portafolio personal de un desarrollador web: perfil, biografía, proyectos y contacto.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html"><span data-perfil="nombre">Sebastian</span><span>.dev</span></a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">☰</button>
+      <nav aria-label="Principal">
+        <ul class="nav__list" id="menu">
+          <li><a class="nav__link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav__link" href="proyectos.html">Proyectos</a></li>
+          <li><a class="nav__link" href="propuesta.html">Propuesta de valor</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner" aria-labelledby="titulo-home">
+      <div class="container banner__grid">
+        <div>
+          <p class="eyebrow">Hola, soy</p>
+          <h1 id="titulo-home"><span data-perfil="nombre">Sebastian</span> <span data-perfil="apellidos">Acuña</span></h1>
+          <p class="banner__lema"><strong data-perfil="titulo"></strong> · <span data-perfil="lema"></span></p>
+          <p data-perfil="descripcion"></p>
+          <p class="banner__datos">
+            <span>📍 <span data-perfil="ciudad"></span></span>
+            <span>✉️ <span data-perfil="correo"></span></span>
+          </p>
+          <div class="banner__acciones">
+            <a class="btn" href="proyectos.html">Ver mis proyectos</a>
+            <a class="btn btn--ghost" href="#contacto">Contáctame</a>
+          </div>
+        </div>
+        <div class="banner__foto">
+          <img data-perfil-foto src="assets/perfil.svg" alt="Foto de perfil" width="400" height="400">
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="biografia" aria-labelledby="titulo-bio">
+      <div class="container">
+        <div class="section__title">
+          <p class="eyebrow">Mi recorrido</p>
+          <h2 id="titulo-bio">Biografía</h2>
+          <p>Los momentos que me trajeron hasta aquí.</p>
+        </div>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="contacto" aria-labelledby="titulo-contacto">
+      <div class="container">
+        <div class="section__title">
+          <h2 id="titulo-contacto">Contacto o nuevo proyecto</h2>
+          <p>Cuéntame tu idea o pregunta.</p>
+        </div>
+
+        <div class="contacto__grid">
+          <form class="form" id="form-contacto" novalidate>
+            <div class="form__row">
+              <div class="field">
+                <label for="nombre">Nombre</label>
+                <input id="nombre" name="nombre" type="text" maxlength="20" autocomplete="given-name" required aria-describedby="err-nombre">
+                <span class="field__error" id="err-nombre" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="apellidos">Apellidos</label>
+                <input id="apellidos" name="apellidos" type="text" maxlength="20" autocomplete="family-name" required aria-describedby="err-apellidos">
+                <span class="field__error" id="err-apellidos" role="alert"></span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="correo">Correo electrónico</label>
+              <input id="correo" name="correo" type="email" autocomplete="email" required aria-describedby="err-correo">
+              <span class="field__error" id="err-correo" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="telefono">Teléfono</label>
+              <input id="telefono" name="telefono" type="tel" inputmode="numeric" maxlength="15" autocomplete="tel" required aria-describedby="err-telefono">
+              <span class="field__error" id="err-telefono" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="mensaje">Describe tu proyecto o pregunta</label>
+              <textarea id="mensaje" name="mensaje" required aria-describedby="err-mensaje"></textarea>
+              <span class="field__error" id="err-mensaje" role="alert"></span>
+            </div>
+            <button class="btn" type="submit" id="btn-enviar">Enviar email</button>
+            <div class="gracias" id="gracias" role="status" hidden></div>
+          </form>
+
+          <div aria-labelledby="titulo-testimonios">
+            <h3 id="titulo-testimonios">Lo que dicen de mí</h3>
+            <div class="carrusel" id="carrusel" role="region" aria-roledescription="carrusel" aria-label="Testimonios">
+              <div class="carrusel__viewport">
+                <div class="carrusel__track" id="carrusel-track"></div>
+              </div>
+              <div class="carrusel__controles">
+                <button class="carrusel__btn" id="car-prev" type="button" aria-label="Testimonio anterior">‹</button>
+                <div class="carrusel__dots" id="car-dots"></div>
+                <button class="carrusel__btn" id="car-next" type="button" aria-label="Testimonio siguiente">›</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h3><span data-perfil="nombre"></span> <span data-perfil="apellidos"></span></h3>
+          <p data-perfil="titulo"></p>
+        </div>
+        <div>
+          <h3>Navegación</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="proyectos.html">Proyectos</a></li>
+            <li><a href="propuesta.html">Propuesta de valor</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contacto</h3>
+          <ul>
+            <li data-perfil="correo"></li>
+            <li data-perfil="ciudad"></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Redes</h3>
+          <ul id="footer-redes"></ul>
+        </div>
+      </div>
+      <p class="footer__copy">© <span data-anio></span> <span data-perfil="nombre"></span> <span data-perfil="apellidos"></span>. Proyecto final.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
