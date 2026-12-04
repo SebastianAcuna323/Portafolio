@@ -38,8 +38,7 @@ const BIOGRAFIA = [
 const REDES = [
   { nombre: "Instagram", usuario: "Ver mi perfil", url: "https://www.instagram.com/", icono: "IG" },
   { nombre: "LinkedIn",  usuario: "Ver mi perfil", url: "https://www.linkedin.com/", icono: "in" },
-  { nombre: "GitHub",    usuario: "Ver mi perfil", url: "https://github.com/",       icono: "GH" },
-  { nombre: "Facebook",  usuario: "Ver mi perfil", url: "https://www.facebook.com/", icono: "f" }
+  { nombre: "GitHub",    usuario: "Ver mi perfil", url: "https://github.com/",       icono: "GH" }
 ];
 
 const TESTIMONIOS = [

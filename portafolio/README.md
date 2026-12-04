@@ -35,7 +35,7 @@ Es una página libre donde cuento quién soy fuera de la programación. Ahí hab
 ### En todas las vistas
 
 - Un menú arriba para ir a Home, Proyectos y Propuesta de valor.
-- Un pie de página con mi nombre, correo, ciudad y enlaces a mis redes sociales (Instagram, LinkedIn, GitHub y Facebook).
+- Un pie de página con mi nombre, correo, ciudad y enlaces a mis redes sociales (Instagram, LinkedIn y GitHub).
 - Que se vea bien tanto en computador como en celular.
 
 ### Home
@@ -88,7 +88,7 @@ Cómo funcionan las partes principales:
 
 ## 4. Cómo poner en funcionamiento el proyecto
 
-No hay que instalar nada. Solo se necesita un navegador.
+No hay que instalar nada. Solo se necesita un navegador (Chrome, Edge o Firefox).
 
 1. Descargar el proyecto. Si se tiene Git, se puede clonar el repositorio:
 
@@ -108,3 +108,6 @@ Para comprobar que todo funciona:
 - **Proyectos:** cambiar de página, usar los filtros solos y juntos, pulsar «Limpiar filtros» y abrir un «Ver detalle».
 - **Propuesta de valor:** cambiar entre las tres pestañas.
 
+Los proyectos y los mensajes que se envían quedan guardados en el navegador. Si se quieren borrar, se puede abrir las herramientas del navegador con F12, entrar a *Application* → *Local Storage* y eliminar `proyectos` y `mensajes`.
+
+Para cambiar mis datos o los proyectos, se edita el archivo `js/data.js`. Si se cambian los proyectos, hay que cambiar también el número de versión (`VERSION_DATOS`) que está al inicio de `js/proyectos.js`, para que el navegador cargue los nuevos.
