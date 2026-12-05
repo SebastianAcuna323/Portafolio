@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyectos | Portafolio de desarrollador web</title>
+  <meta name="description" content="Listado de proyectos con filtros, paginación y detalle.">
+  <link rel="stylesheet" href="css/proyectos.css">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html"><span data-perfil="nombre">Sebastian</span><span>.dev</span></a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">☰</button>
+      <nav aria-label="Principal">
+        <ul class="nav__list" id="menu">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="proyectos.html" aria-current="page">Proyectos</a></li>
+          <li><a class="nav__link" href="propuesta.html">Propuesta de valor</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-title">
+      <p class="eyebrow">Portafolio</p>
+      <h1>Mis proyectos</h1>
+      <p>Explora el trabajo realizado. Filtra por nombre, categoría y fecha, y abre el detalle de cada proyecto.</p>
+    </div>
+
+    <section class="filtros" aria-label="Filtros">
+      <form id="form-filtros" novalidate>
+        <div class="filtros__grid">
+          <div class="field">
+            <label for="f-nombre">Buscar por nombre</label>
+            <input id="f-nombre" type="search" placeholder="Ej. tienda, dashboard…">
+          </div>
+          <div class="field">
+            <label for="f-categoria">Categoría</label>
+            <select id="f-categoria">
+              <option value="">Todas</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-desde">Fecha desde</label>
+            <input id="f-desde" type="date">
+          </div>
+          <div class="field">
+            <label for="f-hasta">Fecha hasta</label>
+            <input id="f-hasta" type="date">
+          </div>
+          <div class="filtros__botones">
+            <button class="btn" type="submit" id="btn-filtrar">Filtrar</button>
+            <button class="btn btn--ghost" type="button" id="btn-limpiar">Limpiar filtros</button>
+          </div>
+        </div>
+        <p class="field__error" id="err-fechas" role="alert"></p>
+      </form>
+    </section>
+
+    <section aria-label="Lista de proyectos">
+      <div class="resumen">
+        <span id="resumen" role="status" aria-live="polite"></span>
+        <span id="pagina-info"></span>
+      </div>
+
+      <div class="estado" id="cargando"><div class="spinner"></div>Cargando proyectos…</div>
+      <div class="estado" id="vacio" hidden>No hay proyectos que coincidan con los filtros.</div>
+
+      <div class="cards" id="cards"></div>
+
+      <nav class="paginacion" id="paginacion" aria-label="Paginación de proyectos"></nav>
+    </section>
+  </main>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="sidebar" id="sidebar" role="dialog" aria-modal="true" aria-labelledby="sidebar-titulo" aria-hidden="true">
+    <div class="sidebar__head">
+      <h2 id="sidebar-titulo">Detalle del proyecto</h2>
+      <button class="sidebar__cerrar" id="sidebar-cerrar" type="button" aria-label="Cerrar detalle">×</button>
+    </div>
+    <div class="sidebar__cuerpo" id="sidebar-cuerpo"></div>
+  </aside>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h3><span data-perfil="nombre"></span> <span data-perfil="apellidos"></span></h3>
+          <p data-perfil="titulo"></p>
+        </div>
+        <div>
+          <h3>Navegación</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="proyectos.html">Proyectos</a></li>
+            <li><a href="propuesta.html">Propuesta de valor</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contacto</h3>
+          <ul>
+            <li data-perfil="correo"></li>
+            <li data-perfil="ciudad"></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Redes</h3>
+          <ul id="footer-redes"></ul>
+        </div>
+      </div>
+      <p class="footer__copy">© <span data-anio></span> <span data-perfil="nombre"></span> <span data-perfil="apellidos"></span>. Proyecto final.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/proyectos.js"></script>
+</body>
+</html>

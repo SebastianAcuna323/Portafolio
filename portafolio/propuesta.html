@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Propuesta de valor | Portafolio de desarrollador web</title>
+  <meta name="description" content="Quién soy fuera del código: mi equipo de fútbol, mis entrenamientos y mis torneos.">
+  <link rel="stylesheet" href="css/propuesta.css">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html"><span data-perfil="nombre">Sebastian</span><span>.dev</span></a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">☰</button>
+      <nav aria-label="Principal">
+        <ul class="nav__list" id="menu">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="proyectos.html">Proyectos</a></li>
+          <li><a class="nav__link" href="propuesta.html" aria-current="page">Propuesta de valor</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-valor" aria-labelledby="titulo-valor">
+      <div class="container">
+        <p class="eyebrow" style="color:#ffb4a4" id="valor-eyebrow">Propuesta de valor</p>
+        <h1 id="titulo-valor">El fútbol es mi escuela de trabajo en equipo</h1>
+        <p id="valor-texto">Juego en Los Halcones de Cali, un equipo de amigos que entrena cada semana y compite en torneos de la ciudad. Ahí aprendí a comunicarme, a perder sin rendirme y a cumplir con mi parte.</p>
+        <a class="btn" href="index.html#contacto">Escríbeme</a>
+        <div class="cifras" id="cifras"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="titulo-detalle">
+      <div class="container">
+        <div class="section__title">
+          <h2 id="titulo-detalle">Mi vida fuera del código</h2>
+          <p>Elige una pestaña para ver el detalle.</p>
+        </div>
+        <div class="tabs">
+          <div class="tabs__lista" role="tablist" aria-label="Detalle de la propuesta" id="tabs-lista"></div>
+          <div id="tabs-paneles"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h3><span data-perfil="nombre"></span> <span data-perfil="apellidos"></span></h3>
+          <p data-perfil="titulo"></p>
+        </div>
+        <div>
+          <h3>Navegación</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="proyectos.html">Proyectos</a></li>
+            <li><a href="propuesta.html">Propuesta de valor</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contacto</h3>
+          <ul>
+            <li data-perfil="correo"></li>
+            <li data-perfil="ciudad"></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Redes</h3>
+          <ul id="footer-redes"></ul>
+        </div>
+      </div>
+      <p class="footer__copy">© <span data-anio></span> <span data-perfil="nombre"></span> <span data-perfil="apellidos"></span>. Proyecto final.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/propuesta.js"></script>
+</body>
+</html>
