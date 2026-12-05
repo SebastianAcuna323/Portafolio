@@ -17,7 +17,7 @@ La página tiene tres vistas (tres páginas). En todas aparece arriba un menú p
 
 Es la página de inicio. Tiene dos partes:
 
-- **Presentación y biografía:** arriba aparece mi nombre, mi foto, una descripción corta de mi perfil y dos botones: uno para ir a mis proyectos y otro para ir al formulario de contacto. Más abajo hay una línea de tiempo con lo que he hecho desde que entré a la universidad en 2023 (salvo el ingreso a la universidad, los demás hitos son hipotéticos, inventados como ejemplo para este proyecto).
+- **Presentación y biografía:** arriba aparece mi nombre, un logo de desarrollo de software, una descripción corta de mi perfil y dos botones: uno para ir a mis proyectos y otro para ir al formulario de contacto. Más abajo hay una línea de tiempo con lo que he hecho desde que entré a la universidad en 2023 (salvo el ingreso a la universidad, los demás hitos son hipotéticos, inventados como ejemplo para este proyecto).
 - **Formulario de contacto y testimonios:** un formulario para que cualquier persona me escriba su pregunta o me cuente de un proyecto. Cuando lo envía correctamente le sale un mensaje de agradecimiento. Debajo están los testimonios, que son comentarios de compañeros sobre cómo es trabajar conmigo (son hipotéticos, los inventé solo como ejemplo para este proyecto).
 
 ### Proyectos
@@ -40,7 +40,7 @@ Es una página libre donde cuento quién soy fuera de la programación. Ahí hab
 
 ### Home
 
-- Mi nombre como título, una imagen mía y la descripción de mi perfil.
+- Mi nombre como título, un logo de desarrollo de software y la descripción de mi perfil.
 - Un botón para ir a los proyectos y otro para ir al formulario.
 - Una línea de tiempo con mi biografía.
 - Un formulario con nombre, apellidos, correo, teléfono y un espacio para escribir la consulta, con su botón de enviar.
@@ -71,10 +71,10 @@ Es una página libre donde cuento quién soy fuera de la programación. Ahí hab
 Para que sea fácil de entender, lo dividí en partes:
 
 - **Las tres páginas** (`index.html`, `proyectos.html` y `propuesta.html`): son lo que se ve en pantalla, una por cada vista.
-- **El diseño** (`css/styles.css`): un solo archivo con los colores, tamaños y la forma en que se acomoda todo. Lo usan las tres páginas para que se vean parecidas.
+- **El diseño** (`css/index.css`, `css/proyectos.css` y `css/propuesta.css`): cada página tiene su propia hoja de estilos, con los colores, tamaños y la forma en que se acomoda todo. Las tres usan los mismos colores y tipografía para que se vean parecidas.
 - **El funcionamiento** (carpeta `js`): cada página tiene su archivo para que los botones, el formulario y los filtros hagan lo que deben.
 - **Los datos** (`js/data.js`): aquí están escritos mi perfil, mi biografía, las redes, los testimonios y los 24 proyectos. Si quiero cambiar un texto, lo cambio en este archivo y se actualiza en toda la página.
-- **La imagen** (`assets/perfil.svg`): es la imagen de perfil. Se puede cambiar por una foto mía.
+- **La imagen** (`assets/logo.svg`): es el logo de desarrollo de software que aparece en la presentación del Home.
 
 Cómo funcionan las partes principales:
 

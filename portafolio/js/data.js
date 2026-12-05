@@ -9,7 +9,7 @@ const PERFIL = {
     "Busco proyectos donde aprender y aportar desde el primer día.",
   correo: "sebsg203@gmail.com",
   ciudad: "Cali, Colombia",
-  foto: "assets/perfil.svg"
+  foto: "assets/logo.svg"
 };
 
 const BIOGRAFIA = [
