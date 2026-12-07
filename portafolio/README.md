@@ -1,13 +1,4 @@
-# Mi portafolio personal
 
-Este es mi proyecto final de Fundamentos web. Es una página web que sirve como mi portafolio: ahí cuento quién soy, muestro los proyectos en los que he trabajado y dejo un formulario para que me puedan escribir.
-
-Lo hice yo mismo con HTML, CSS y JavaScript, sin usar librerías ni programas extra.
-
-**Autor:** Sebastian Acuña
-**Correo:** sebsg203@gmail.com
-
----
 
 ## 1. Descripción de las vistas
 
@@ -91,12 +82,7 @@ Cómo funcionan las partes principales:
 No hay que instalar nada. Solo se necesita un navegador (Chrome, Edge o Firefox).
 
 1. Descargar el proyecto. Si se tiene Git, se puede clonar el repositorio:
-
-   ```
-   git clone <URL-DEL-REPOSITORIO>
-   ```
-
-   También se puede descargar como ZIP desde GitHub y descomprimir.
+ También se puede descargar como ZIP desde GitHub y descomprimir.
 
 2. Abrir la carpeta del proyecto y hacer doble clic en el archivo `index.html`. Se abre la página en el navegador.
 
@@ -107,7 +93,3 @@ Para comprobar que todo funciona:
 - **Home:** probar el formulario vacío (muestra avisos), luego llenarlo bien y enviarlo (sale el agradecimiento).
 - **Proyectos:** cambiar de página, usar los filtros solos y juntos, pulsar «Limpiar filtros» y abrir un «Ver detalle».
 - **Propuesta de valor:** cambiar entre las tres pestañas.
-
-Los proyectos y los mensajes que se envían quedan guardados en el navegador. Si se quieren borrar, se puede abrir las herramientas del navegador con F12, entrar a *Application* → *Local Storage* y eliminar `proyectos` y `mensajes`.
-
-Para cambiar mis datos o los proyectos, se edita el archivo `js/data.js`. Si se cambian los proyectos, hay que cambiar también el número de versión (`VERSION_DATOS`) que está al inicio de `js/proyectos.js`, para que el navegador cargue los nuevos.
